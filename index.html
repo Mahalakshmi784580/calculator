@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Glassmorphic Calculator | Lightweight & Responsive</title>
+    <meta name="description" content="A simple, premium-designed, lightweight glassmorphic calculator with rich animations and physical keyboard support.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- JS is deferred to ensure DOM is fully loaded before executing -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="calculator-container" id="calculator">
+        <!-- Header bar indicating calculator style and online status -->
+        <div class="calculator-header">
+            <span class="brand">Nova Calc</span>
+            <span class="status-dot" title="Ready to calculate"></span>
+        </div>
+
+        <!-- Display Screen Area -->
+        <div class="calculator-screen">
+            <div class="history" id="history-display" aria-live="polite"></div>
+            <div class="display" id="current-display" aria-live="polite">0</div>
+        </div>
+
+        <!-- Calculation Grid -->
+        <div class="calculator-grid">
+            <!-- First Row (Functions & Division) -->
+            <button class="calc-btn btn-danger" data-action="clear" id="btn-clear" aria-label="Clear All">AC</button>
+            <button class="calc-btn btn-fn" data-action="delete" id="btn-delete" aria-label="Delete last digit">DEL</button>
+            <button class="calc-btn btn-fn" data-action="percent" id="btn-percent" aria-label="Percentage">%</button>
+            <button class="calc-btn btn-op" data-operator="/" id="btn-divide" aria-label="Divide">÷</button>
+
+            <!-- Second Row (7-9 & Multiplication) -->
+            <button class="calc-btn btn-num" data-number="7" id="btn-7">7</button>
+            <button class="calc-btn btn-num" data-number="8" id="btn-8">8</button>
+            <button class="calc-btn btn-num" data-number="9" id="btn-9">9</button>
+            <button class="calc-btn btn-op" data-operator="*" id="btn-multiply" aria-label="Multiply">×</button>
+
+            <!-- Third Row (4-6 & Subtraction) -->
+            <button class="calc-btn btn-num" data-number="4" id="btn-4">4</button>
+            <button class="calc-btn btn-num" data-number="5" id="btn-5">5</button>
+            <button class="calc-btn btn-num" data-number="6" id="btn-6">6</button>
+            <button class="calc-btn btn-op" data-operator="-" id="btn-subtract" aria-label="Subtract">−</button>
+
+            <!-- Fourth Row (1-3 & Addition) -->
+            <button class="calc-btn btn-num" data-number="1" id="btn-1">1</button>
+            <button class="calc-btn btn-num" data-number="2" id="btn-2">2</button>
+            <button class="calc-btn btn-num" data-number="3" id="btn-3">3</button>
+            <button class="calc-btn btn-op" data-operator="+" id="btn-add" aria-label="Add">+</button>
+
+            <!-- Fifth Row (0, Decimal, Equals) -->
+            <button class="calc-btn btn-num" data-number="0" id="btn-0">0</button>
+            <button class="calc-btn btn-num" data-action="decimal" id="btn-decimal">.</button>
+            <button class="calc-btn btn-op btn-equals" data-action="calculate" id="btn-equals" aria-label="Equals">=</button>
+        </div>
+
+        <!-- Interactive hint showing user keyboard controls -->
+        <div class="keyboard-hint">
+            Supports keyboard inputs (0-9, +, -, *, /, Enter, Backspace, Esc)
+        </div>
+    </div>
+
+</body>
+</html>
